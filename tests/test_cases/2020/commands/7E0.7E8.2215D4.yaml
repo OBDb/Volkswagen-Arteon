@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     ARTEON_LAMBDA_OUTPUT: 0.00052
   response: 7E8076215D4001184D0
+- expected_values:
+    ARTEON_LAMBDA_OUTPUT: 0.00052
+  response: 7E8076215D400118BD8

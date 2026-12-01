@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.222930
 test_cases:
 - expected_values:
-    ARTEON_CAM_ADJ_INT_BANK_1: 38.04
-  response: 7E8056229300EDC
+    ARTEON_CAM_ADJ_INT_BANK_1: 11.25
+  response: '7E8056229300465'
 - expected_values:
     ARTEON_CAM_ADJ_INT_BANK_1: 41.06
   response: 7E805622930100A

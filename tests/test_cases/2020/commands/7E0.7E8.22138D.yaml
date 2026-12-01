@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.22138D
 test_cases:
 - expected_values:
-    ARTEON_IGA_IGC_3: -8.26825
-  response: 7E80462138D49
+    ARTEON_IGA_IGC_3: -15.01375
+  response: 7E80462138D37
 - expected_values:
     ARTEON_IGA_IGC_3: 22.46125
   response: 7E80462138D9B

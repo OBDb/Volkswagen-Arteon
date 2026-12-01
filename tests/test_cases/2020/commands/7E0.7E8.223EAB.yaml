@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     ARTEON_CHG_P_CTRL_VLV_V_POS: 3.51567
   response: 7E805623EAB5A00
+- expected_values:
+    ARTEON_CHG_P_CTRL_VLV_V_POS: 3.55474
+  response: 7E805623EAB5B00

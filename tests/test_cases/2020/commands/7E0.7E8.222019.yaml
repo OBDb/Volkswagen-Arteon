@@ -27,3 +27,6 @@ test_cases:
 - expected_values:
     ARTEON_CAM_ADJ_EXH_SPEC: 14
   response: 7E805622019008C
+- expected_values:
+    ARTEON_CAM_ADJ_EXH_SPEC: 17.5
+  response: 7E80562201900AF

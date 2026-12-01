@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.2211CF
 test_cases:
 - expected_values:
-    ARTEON_BRAKE_BOOSTER_P: 409.76038
-  response: 7E8056211CF28FA
+    ARTEON_BRAKE_BOOSTER_P: 331.32388
+  response: 7E8056211CF2122
 - expected_values:
     ARTEON_BRAKE_BOOSTER_P: 429.83825
   response: 7E8056211CF2AFC

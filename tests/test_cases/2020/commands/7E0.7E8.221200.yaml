@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.221200
 test_cases:
 - expected_values:
-    ARTEON_EA888B_BOOST_P_CTRL_1: 89.92
-  response: 7E80562120020E3
+    ARTEON_EA888B_BOOST_P_CTRL_1: 56.2
+  response: 7E80562120014BD
 - expected_values:
     ARTEON_EA888B_BOOST_P_CTRL_1: 98.35
   response: '7E8056212002301'

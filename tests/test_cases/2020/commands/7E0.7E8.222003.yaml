@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.222003
 test_cases:
 - expected_values:
-    ARTEON_AVG_INJ_TIME_7E0: 0.4
-  response: '7E80462200304'
+    ARTEON_AVG_INJ_TIME_7E0: 0
+  response: '7E80462200300'
 - expected_values:
     ARTEON_AVG_INJ_TIME_7E0: 2.6
   response: 7E8046220031A

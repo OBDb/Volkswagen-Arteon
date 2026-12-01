@@ -1,11 +1,8 @@
 command_id: 7E0.7E8.223EA9
 test_cases:
 - expected_values:
-    ARTEON_CHG_P_CTRL_VLV: 6.02
-  response: 7E805623EA9025A
-- expected_values:
-    ARTEON_CHG_P_CTRL_VLV: -30.45
-  response: 7E805623EA9F41B
+    ARTEON_CHG_P_CTRL_VLV: 0
+  response: 7E805623EA90000
 - expected_values:
     ARTEON_CHG_P_CTRL_VLV: -0.7
   response: 7E805623EA9FFBA
