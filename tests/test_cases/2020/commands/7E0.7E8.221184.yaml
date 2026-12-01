@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.221184
 test_cases:
 - expected_values:
+    ARTEON_PSN_EDGE_REL_AD_CAM_1: -3
+  response: 7E805621184FFD0
+- expected_values:
     ARTEON_PSN_EDGE_REL_AD_CAM_1: -2.875
   response: 7E805621184FFD2
 - expected_values:

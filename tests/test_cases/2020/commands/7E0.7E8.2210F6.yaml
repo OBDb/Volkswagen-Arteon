@@ -14,7 +14,7 @@ test_cases:
   response: 7E8076210F68006F7FB
 - expected_values:
     ARTEON_MIS_PER_1000_2_7E0: 32775
-  response: 7E8076210F680071302
+  response: 7E8076210F680073000
 - expected_values:
     ARTEON_MIS_PER_1000_2_7E0: 32798
   response: 7E8076210F6801E1612

@@ -5,7 +5,7 @@ test_cases:
   response: 7E8076210F500000033
 - expected_values:
     ARTEON_MIS_4: 0
-  response: 7E8076210F5000028FA
+  response: 7E8076210F5000030FF
 - expected_values:
     ARTEON_MIS_4: 0
   response: 7E8076210F50000BA09

@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     ARTEON_EA888B_BOOST_P_CTRL_2: 36.53
   response: 7E8056212010DFB
+- expected_values:
+    ARTEON_EA888B_BOOST_P_CTRL_2: 50.58
+  response: '7E8056212011204'

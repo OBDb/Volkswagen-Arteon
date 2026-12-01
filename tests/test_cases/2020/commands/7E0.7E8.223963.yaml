@@ -7,5 +7,5 @@ test_cases:
     ARTEON_KNOCK_SENS_CYL_4: 0.506
   response: 7E80562396301FA
 - expected_values:
-    ARTEON_KNOCK_SENS_CYL_4: 0.516
-  response: '7E8056239630204'
+    ARTEON_KNOCK_SENS_CYL_4: 0.513
+  response: '7E8056239630201'
