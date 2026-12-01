@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     ARTEON_ECT_ENG_START: 51
   response: 7E80562293501FE
+- expected_values:
+    ARTEON_ECT_ENG_START: 60.7
+  response: 7E805622935025F

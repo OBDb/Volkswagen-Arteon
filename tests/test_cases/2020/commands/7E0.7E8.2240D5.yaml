@@ -7,6 +7,12 @@ test_cases:
     ARTEON_EOT_SENS_2: 49
   response: 7E8056240D501EA
 - expected_values:
+    ARTEON_EOT_SENS_2: 52
+  response: 7E8056240D50208
+- expected_values:
+    ARTEON_EOT_SENS_2: 54
+  response: 7E8056240D5021C
+- expected_values:
     ARTEON_EOT_SENS_2: 93
   response: 7E8056240D503A2
 - expected_values:

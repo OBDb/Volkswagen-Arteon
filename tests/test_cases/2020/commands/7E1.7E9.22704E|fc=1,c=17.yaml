@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     ARTEON_ATF_T_CALCULATED: 109
   response: 7E90462704E9F
+- expected_values:
+    ARTEON_ATF_T_CALCULATED: 110
+  response: 7E90462704EA0

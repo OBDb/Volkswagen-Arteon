@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.2211DC
 test_cases:
 - expected_values:
-    ARTEON_MAP_RAW: 5.46875
-  response: 7E8056211DC0046
+    ARTEON_MAP_RAW: 5.39062
+  response: 7E8056211DC0045
 - expected_values:
     ARTEON_MAP_RAW: 460
   response: 7E8056211DC1700

@@ -4,29 +4,5 @@ test_cases:
     ARTEON_CAM_ADJ_EXH_SPEC: 0
   response: '7E8056220190000'
 - expected_values:
-    ARTEON_CAM_ADJ_EXH_SPEC: 2
-  response: '7E8056220190014'
-- expected_values:
-    ARTEON_CAM_ADJ_EXH_SPEC: 3
-  response: 7E805622019001E
-- expected_values:
-    ARTEON_CAM_ADJ_EXH_SPEC: 3.5
-  response: '7E8056220190023'
-- expected_values:
-    ARTEON_CAM_ADJ_EXH_SPEC: 5.5
-  response: '7E8056220190037'
-- expected_values:
-    ARTEON_CAM_ADJ_EXH_SPEC: 6
-  response: 7E805622019003C
-- expected_values:
-    ARTEON_CAM_ADJ_EXH_SPEC: 7
-  response: '7E8056220190046'
-- expected_values:
-    ARTEON_CAM_ADJ_EXH_SPEC: 12.5
-  response: 7E805622019007D
-- expected_values:
-    ARTEON_CAM_ADJ_EXH_SPEC: 14
-  response: 7E805622019008C
-- expected_values:
     ARTEON_CAM_ADJ_EXH_SPEC: 17.5
   response: 7E80562201900AF

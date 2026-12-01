@@ -19,5 +19,11 @@ test_cases:
     ARTEON_CLT_FAN_2_ACTIVATION: 33.2
   response: 7E8056220560CF8
 - expected_values:
+    ARTEON_CLT_FAN_2_ACTIVATION: 33.59
+  response: 7E8056220560D1F
+- expected_values:
     ARTEON_CLT_FAN_2_ACTIVATION: 35.94
   response: 7E8056220560E0A
+- expected_values:
+    ARTEON_CLT_FAN_2_ACTIVATION: 36.33
+  response: 7E8056220560E31

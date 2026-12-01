@@ -4,8 +4,8 @@ test_cases:
     ARTEON_CAT_T_BANK_1: 247.725
   response: 7E805621298208E
 - expected_values:
-    ARTEON_CAT_T_BANK_1: 429.475
-  response: 7E8056212982BEA
+    ARTEON_CAT_T_BANK_1: 382.2875
+  response: 7E80562129828F7
 - expected_values:
     ARTEON_CAT_T_BANK_1: 703.475
   response: 7E8056212983D0A

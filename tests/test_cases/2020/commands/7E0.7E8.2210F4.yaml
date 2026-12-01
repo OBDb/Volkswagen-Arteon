@@ -4,8 +4,8 @@ test_cases:
     ARTEON_MIS_PER_1000_3_7E0: 486
   response: 7E8056210F401E6
 - expected_values:
-    ARTEON_MIS_PER_1000_3_7E0: 495
-  response: 7E8056210F401EF
+    ARTEON_MIS_PER_1000_3_7E0: 508
+  response: 7E8056210F401FC
 - expected_values:
     ARTEON_MIS_PER_1000_3_7E0: 630
   response: 7E8056210F40276

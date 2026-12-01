@@ -4,8 +4,8 @@ test_cases:
     ARTEON_ENG_TQ_7E0: 2.8
   response: 7E80562437C001C
 - expected_values:
-    ARTEON_ENG_TQ_7E0: 25.7
-  response: 7E80562437C0101
+    ARTEON_ENG_TQ_7E0: 25.6
+  response: 7E80562437C0100
 - expected_values:
     ARTEON_ENG_TQ_7E0: 101.8
   response: 7E80562437C03FA

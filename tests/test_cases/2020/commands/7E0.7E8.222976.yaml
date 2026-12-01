@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.222976
 test_cases:
 - expected_values:
+    ARTEON_EXH_GAS_T_SENS_1: 648.6
+  response: '7E8056229761956'
+- expected_values:
     ARTEON_EXH_GAS_T_SENS_1: 705.8
   response: 7E8056229761B92
 - expected_values:
@@ -9,3 +12,6 @@ test_cases:
 - expected_values:
     ARTEON_EXH_GAS_T_SENS_1: 1110
   response: 7E8056229762B5C
+- expected_values:
+    ARTEON_EXH_GAS_T_SENS_1: -40
+  response: 7E805622976FE70
