@@ -4,8 +4,8 @@ test_cases:
     ARTEON_ECT_RADIATOR_OUTLET_SPEC: 59.2
   response: 7E80562202C0250
 - expected_values:
+    ARTEON_ECT_RADIATOR_OUTLET_SPEC: 72
+  response: 7E80562202C02D0
+- expected_values:
     ARTEON_ECT_RADIATOR_OUTLET_SPEC: 77.2
   response: 7E80562202C0304
-- expected_values:
-    ARTEON_ECT_RADIATOR_OUTLET_SPEC: 90
-  response: 7E80562202C0384

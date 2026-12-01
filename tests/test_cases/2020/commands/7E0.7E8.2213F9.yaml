@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.2213F9
 test_cases:
 - expected_values:
-    ARTEON_NL_PRE_3: 0.22247
-  response: 7E8056213F90B64
+    ARTEON_NL_PRE_3: 0.20226
+  response: 7E8056213F90A5B
 - expected_values:
     ARTEON_NL_PRE_3: 0.27374
   response: 7E8056213F90E04

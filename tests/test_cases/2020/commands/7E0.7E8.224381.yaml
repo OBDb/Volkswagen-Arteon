@@ -4,29 +4,8 @@ test_cases:
     ARTEON_LONG_TERM_FUEL_TRIM_IDLE_7E0: 0
   response: '7E8056243810000'
 - expected_values:
-    ARTEON_LONG_TERM_FUEL_TRIM_IDLE_7E0: -327
-  response: '7E8056243818000'
-- expected_values:
     ARTEON_LONG_TERM_FUEL_TRIM_IDLE_7E0: -0.3
   response: 7E805624381FFE2
-- expected_values:
-    ARTEON_LONG_TERM_FUEL_TRIM_IDLE_7E0: -0.28
-  response: 7E805624381FFE4
-- expected_values:
-    ARTEON_LONG_TERM_FUEL_TRIM_IDLE_7E0: -0.25
-  response: 7E805624381FFE7
-- expected_values:
-    ARTEON_LONG_TERM_FUEL_TRIM_IDLE_7E0: -0.23
-  response: 7E805624381FFE9
-- expected_values:
-    ARTEON_LONG_TERM_FUEL_TRIM_IDLE_7E0: -0.11
-  response: 7E805624381FFF5
-- expected_values:
-    ARTEON_LONG_TERM_FUEL_TRIM_IDLE_7E0: -0.08
-  response: 7E805624381FFF8
-- expected_values:
-    ARTEON_LONG_TERM_FUEL_TRIM_IDLE_7E0: -0.04
-  response: 7E805624381FFFC
 - expected_values:
     ARTEON_LONG_TERM_FUEL_TRIM_IDLE_7E0: -0.02
   response: 7E805624381FFFE

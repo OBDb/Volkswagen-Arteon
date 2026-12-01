@@ -4,8 +4,8 @@ test_cases:
     ARTEON_FUEL_HIGH_P_SPEC: 29.8
   response: 7E80562293B012A
 - expected_values:
-    ARTEON_FUEL_HIGH_P_SPEC: 101.4
-  response: 7E80562293B03F6
+    ARTEON_FUEL_HIGH_P_SPEC: 51.1
+  response: 7E80562293B01FF
 - expected_values:
     ARTEON_FUEL_HIGH_P_SPEC: 103.3
   response: 7E80562293B0409

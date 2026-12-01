@@ -7,8 +7,8 @@ test_cases:
     ARTEON_EXH_GAS_T: 395.4
   response: 7E80562F43C1102
 - expected_values:
-    ARTEON_EXH_GAS_T: 625
-  response: 7E80562F43C19FA
+    ARTEON_EXH_GAS_T: 497.1
+  response: 7E80562F43C14FB
 - expected_values:
     ARTEON_EXH_GAS_T: 706.8
   response: 7E80562F43C1D2C

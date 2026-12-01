@@ -4,5 +4,8 @@ test_cases:
     ARTEON_CTR_MIS_DC_MMV_CYL_0: 12
   response: 7E80562148D000C
 - expected_values:
+    ARTEON_CTR_MIS_DC_MMV_CYL_0: 13
+  response: 7E80562148D000D
+- expected_values:
     ARTEON_CTR_MIS_DC_MMV_CYL_0: 15
   response: 7E80562148D000F

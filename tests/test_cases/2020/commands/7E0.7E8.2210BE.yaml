@@ -4,8 +4,8 @@ test_cases:
     ARTEON_REQ_TQ_AMOUNT: 34.4
   response: 7E8056210BE0158
 - expected_values:
-    ARTEON_REQ_TQ_AMOUNT: 41
-  response: 7E8056210BE019A
+    ARTEON_REQ_TQ_AMOUNT: 95.8
+  response: 7E8056210BE03BE
 - expected_values:
     ARTEON_REQ_TQ_AMOUNT: 287.9
   response: 7E8056210BE0B3F

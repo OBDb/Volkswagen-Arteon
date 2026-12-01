@@ -15,3 +15,6 @@ test_cases:
 - expected_values:
     ARTEON_DIRECT_INJECTIONS: 115164039
   response: 7E80762426706DD4387
+- expected_values:
+    ARTEON_DIRECT_INJECTIONS: 115169057
+  response: 7E80762426706DD5721

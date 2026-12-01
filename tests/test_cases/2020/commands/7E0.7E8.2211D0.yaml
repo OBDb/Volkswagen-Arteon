@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     ARTEON_TCO_1_ST: 51
   response: 7E8046211D05B
+- expected_values:
+    ARTEON_TCO_1_ST: 61
+  response: 7E8046211D065
