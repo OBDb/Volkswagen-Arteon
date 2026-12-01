@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.223E70
+test_cases:
+- expected_values:
+    ARTEON_INT_MANIFOLD_P_RAW: 0.252
+  response: 7E805623E7000FC
+- expected_values:
+    ARTEON_INT_MANIFOLD_P_RAW: 0.256
+  response: 7E805623E700100
+- expected_values:
+    ARTEON_INT_MANIFOLD_P_RAW: 1.022
+  response: 7E805623E7003FE
+- expected_values:
+    ARTEON_INT_MANIFOLD_P_RAW: 1.059
+  response: 7E805623E700423

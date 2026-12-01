@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.222028
+test_cases:
+- expected_values:
+    ARTEON_ACTIVATION_FUEL_PMP: 10
+  response: 7E80562202803E8
+- expected_values:
+    ARTEON_ACTIVATION_FUEL_PMP: 58.8
+  response: 7E80562202816F8
+- expected_values:
+    ARTEON_ACTIVATION_FUEL_PMP: 61.47
+  response: '7E8056220281803'
+- expected_values:
+    ARTEON_ACTIVATION_FUEL_PMP: 70
+  response: 7E8056220281B58

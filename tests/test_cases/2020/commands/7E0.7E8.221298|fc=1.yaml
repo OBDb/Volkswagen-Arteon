@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221298|fc=1
+test_cases:
+- expected_values:
+    ARTEON_CAT_T_BANK_1: 429.475
+  response: 7E8056212982BEA
+- expected_values:
+    ARTEON_CAT_T_BANK_1: 703.475
+  response: 7E8056212983D0A
+- expected_values:
+    ARTEON_CAT_T_BANK_1: 737.9125
+  response: 7E8056212983F31

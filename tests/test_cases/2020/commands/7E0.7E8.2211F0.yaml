@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2211F0
+test_cases:
+- expected_values:
+    ARTEON_BOOST_P_ACT: 32.15625
+  response: 7E8056211F01014
+- expected_values:
+    ARTEON_BOOST_P_ACT: 44.00781
+  response: 7E8056211F01601
+- expected_values:
+    ARTEON_BOOST_P_ACT: 55.85156
+  response: 7E8056211F01BED
+- expected_values:
+    ARTEON_BOOST_P_ACT: 59.14062
+  response: 7E8056211F01D92

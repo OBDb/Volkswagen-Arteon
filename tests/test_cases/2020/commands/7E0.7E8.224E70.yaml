@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.224E70
+test_cases:
+- expected_values:
+    ARTEON_KNOCK_SENSORS_AVG_V_1_2: 0.313
+  response: 7E805624E700139
+- expected_values:
+    ARTEON_KNOCK_SENSORS_AVG_V_1_2: 0.508
+  response: 7E805624E7001FC
+- expected_values:
+    ARTEON_KNOCK_SENSORS_AVG_V_1_2: 0.527
+  response: 7E805624E70020F

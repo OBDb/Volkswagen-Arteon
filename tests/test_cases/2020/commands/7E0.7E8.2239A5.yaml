@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2239A5
+test_cases:
+- expected_values:
+    ARTEON_CHG_P_ACTUATOR_ADPT: 698.2
+  response: 7E8056239A50DA3
+- expected_values:
+    ARTEON_CHG_P_ACTUATOR_ADPT: 710
+  response: 7E8056239A50DDE

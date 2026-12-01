@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2213CD
+test_cases:
+- expected_values:
+    ARTEON_MAF_RATE: 1.53125
+  response: 7E8056213CD0031
+- expected_values:
+    ARTEON_MAF_RATE: 7.96875
+  response: 7E8056213CD00FF
+- expected_values:
+    ARTEON_MAF_RATE: 56.03125
+  response: 7E8056213CD0701
+- expected_values:
+    ARTEON_MAF_RATE: 149.375
+  response: 7E8056213CD12AC

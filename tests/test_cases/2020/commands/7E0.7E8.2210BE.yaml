@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2210BE
+test_cases:
+- expected_values:
+    ARTEON_REQ_TQ_AMOUNT: 35.8
+  response: 7E8056210BE0166
+- expected_values:
+    ARTEON_REQ_TQ_AMOUNT: 41
+  response: 7E8056210BE019A

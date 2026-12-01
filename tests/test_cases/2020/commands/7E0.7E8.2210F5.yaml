@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2210F5
+test_cases:
+- expected_values:
+    ARTEON_MIS_4: 0
+  response: 7E8076210F500000033
+- expected_values:
+    ARTEON_MIS_4: 0
+  response: 7E8076210F5000028FA
+- expected_values:
+    ARTEON_MIS_4: 0
+  response: 7E8076210F50000BA09
+- expected_values:
+    ARTEON_MIS_4: 0
+  response: 7E8076210F50000CA34

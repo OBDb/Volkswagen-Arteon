@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22F43C
+test_cases:
+- expected_values:
+    ARTEON_EXH_GAS_T: 371.8
+  response: 7E80562F43C1016
+- expected_values:
+    ARTEON_EXH_GAS_T: 395.4
+  response: 7E80562F43C1102
+- expected_values:
+    ARTEON_EXH_GAS_T: 625
+  response: 7E80562F43C19FA
+- expected_values:
+    ARTEON_EXH_GAS_T: 706.8
+  response: 7E80562F43C1D2C

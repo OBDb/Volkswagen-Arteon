@@ -1,0 +1,8 @@
+command_id: 7E1.7E9.22203F|fc=1,c=17
+test_cases:
+- expected_values:
+    ARTEON_TORQUE_LIMITATION: 335
+  response: 7E90562203F014F
+- expected_values:
+    ARTEON_TORQUE_LIMITATION: 399
+  response: 7E90562203F018F

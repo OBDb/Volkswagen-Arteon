@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.221184
+test_cases:
+- expected_values:
+    ARTEON_PSN_EDGE_REL_AD_CAM_1: -2.875
+  response: 7E805621184FFD2
+- expected_values:
+    ARTEON_PSN_EDGE_REL_AD_CAM_1: -2.8125
+  response: 7E805621184FFD3
+- expected_values:
+    ARTEON_PSN_EDGE_REL_AD_CAM_1: -2.75
+  response: 7E805621184FFD4
+- expected_values:
+    ARTEON_PSN_EDGE_REL_AD_CAM_1: -2.6875
+  response: 7E805621184FFD5
+- expected_values:
+    ARTEON_PSN_EDGE_REL_AD_CAM_1: -2.625
+  response: 7E805621184FFD6
+- expected_values:
+    ARTEON_PSN_EDGE_REL_AD_CAM_1: -2.5625
+  response: 7E805621184FFD7
+- expected_values:
+    ARTEON_PSN_EDGE_REL_AD_CAM_1: -2.375
+  response: 7E805621184FFDA
+- expected_values:
+    ARTEON_PSN_EDGE_REL_AD_CAM_1: -2.125
+  response: 7E805621184FFDE

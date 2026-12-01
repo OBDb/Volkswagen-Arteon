@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.222027
+test_cases:
+- expected_values:
+    ARTEON_FUEL_HIGH_P_ACT: 27.8
+  response: '7E8056220270116'
+- expected_values:
+    ARTEON_FUEL_HIGH_P_ACT: 102.7
+  response: '7E8056220270403'
+- expected_values:
+    ARTEON_FUEL_HIGH_P_ACT: 127
+  response: 7E80562202704F6
+- expected_values:
+    ARTEON_FUEL_HIGH_P_ACT: 139
+  response: 7E805622027056E

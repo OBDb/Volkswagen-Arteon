@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2239A9
+test_cases:
+- expected_values:
+    ARTEON_OXYGEN_CTRL_ADPT: 2.67
+  response: 7E8056239A9010B
+- expected_values:
+    ARTEON_OXYGEN_CTRL_ADPT: 4.9
+  response: 7E8056239A901EA

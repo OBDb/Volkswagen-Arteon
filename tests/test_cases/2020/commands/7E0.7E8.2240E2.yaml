@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.2240E2
+test_cases:
+- expected_values:
+    ARTEON_T_SENS_ENG_T_TGT: 82.5
+  response: 7E8056240E20339
+- expected_values:
+    ARTEON_T_SENS_ENG_T_TGT: 83.3
+  response: 7E8056240E20341
+- expected_values:
+    ARTEON_T_SENS_ENG_T_TGT: 84
+  response: 7E8056240E20348
+- expected_values:
+    ARTEON_T_SENS_ENG_T_TGT: 84.8
+  response: 7E8056240E20350
+- expected_values:
+    ARTEON_T_SENS_ENG_T_TGT: 85.5
+  response: 7E8056240E20357
+- expected_values:
+    ARTEON_T_SENS_ENG_T_TGT: 86.3
+  response: 7E8056240E2035F
+- expected_values:
+    ARTEON_T_SENS_ENG_T_TGT: 87
+  response: 7E8056240E20366
+- expected_values:
+    ARTEON_T_SENS_ENG_T_TGT: 87.8
+  response: 7E8056240E2036E

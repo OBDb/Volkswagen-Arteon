@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.2211CD
+test_cases:
+- expected_values:
+    ARTEON_TCO_1_SYS: 82
+  response: 7E8046211CD7A
+- expected_values:
+    ARTEON_TCO_1_SYS: 83
+  response: 7E8046211CD7B
+- expected_values:
+    ARTEON_TCO_1_SYS: 84
+  response: 7E8046211CD7C
+- expected_values:
+    ARTEON_TCO_1_SYS: 85
+  response: 7E8046211CD7D
+- expected_values:
+    ARTEON_TCO_1_SYS: 86
+  response: 7E8046211CD7E
+- expected_values:
+    ARTEON_TCO_1_SYS: 87
+  response: 7E8046211CD7F
+- expected_values:
+    ARTEON_TCO_1_SYS: 88
+  response: 7E8046211CD80
+- expected_values:
+    ARTEON_TCO_1_SYS: 89
+  response: 7E8046211CD81

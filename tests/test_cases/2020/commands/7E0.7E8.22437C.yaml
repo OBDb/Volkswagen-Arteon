@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22437C
+test_cases:
+- expected_values:
+    ARTEON_ENG_TQ_7E0: 2.8
+  response: 7E80562437C001C
+- expected_values:
+    ARTEON_ENG_TQ_7E0: 101.8
+  response: 7E80562437C03FA
+- expected_values:
+    ARTEON_ENG_TQ_7E0: 128.3
+  response: 7E80562437C0503
+- expected_values:
+    ARTEON_ENG_TQ_7E0: -22.5
+  response: 7E80562437CFF1F

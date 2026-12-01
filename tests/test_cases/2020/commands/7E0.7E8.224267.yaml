@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.224267
+test_cases:
+- expected_values:
+    ARTEON_DIRECT_INJECTIONS: 115086321
+  response: 7E80762426706DC13F1
+- expected_values:
+    ARTEON_DIRECT_INJECTIONS: 115093078
+  response: 7E80762426706DC2E56
+- expected_values:
+    ARTEON_DIRECT_INJECTIONS: 115099140
+  response: 7E80762426706DC4604
+- expected_values:
+    ARTEON_DIRECT_INJECTIONS: 115158317
+  response: 7E80762426706DD2D2D

@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.223997
+test_cases:
+- expected_values:
+    ARTEON_MIXTURE_ADPT_FACTOR_IDLE: 0
+  response: '7E8056239970000'
+- expected_values:
+    ARTEON_MIXTURE_ADPT_FACTOR_IDLE: -2.72
+  response: 7E805623997FEF0
+- expected_values:
+    ARTEON_MIXTURE_ADPT_FACTOR_IDLE: -2.49
+  response: 7E805623997FF07
