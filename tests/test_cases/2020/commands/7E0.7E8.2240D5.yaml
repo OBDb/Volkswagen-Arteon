@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2240D5
+test_cases:
+- expected_values:
+    ARTEON_EOT_SENS_2: 93
+  response: 7E8056240D503A2
+- expected_values:
+    ARTEON_EOT_SENS_2: 94
+  response: 7E8056240D503AC
+- expected_values:
+    ARTEON_EOT_SENS_2: 95
+  response: 7E8056240D503B6
+- expected_values:
+    ARTEON_EOT_SENS_2: 96
+  response: 7E8056240D503C0

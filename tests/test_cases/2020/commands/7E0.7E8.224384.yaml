@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.224384
+test_cases:
+- expected_values:
+    ARTEON_HIGH_P_REGULATION: -9.98
+  response: 7E805624384FC1A
+- expected_values:
+    ARTEON_HIGH_P_REGULATION: -9.77
+  response: 7E805624384FC2F
+- expected_values:
+    ARTEON_HIGH_P_REGULATION: -9.35
+  response: 7E805624384FC59
+- expected_values:
+    ARTEON_HIGH_P_REGULATION: -9.26
+  response: 7E805624384FC62
+- expected_values:
+    ARTEON_HIGH_P_REGULATION: -8.75
+  response: 7E805624384FC95

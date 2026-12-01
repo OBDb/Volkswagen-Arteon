@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.222949
+test_cases:
+- expected_values:
+    ARTEON_AVG_IGN_TIM_ANG: 5.62
+  response: '7E8056229490232'
+- expected_values:
+    ARTEON_AVG_IGN_TIM_ANG: 15.37
+  response: '7E8056229490601'
+- expected_values:
+    ARTEON_AVG_IGN_TIM_ANG: 22.87
+  response: 7E80562294908EF
+- expected_values:
+    ARTEON_AVG_IGN_TIM_ANG: 23.25
+  response: '7E8056229490915'

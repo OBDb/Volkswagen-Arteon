@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2210CA
+test_cases:
+- expected_values:
+    ARTEON_ACCEL_7E0: 16.675
+  response: 7E8056210CA4123

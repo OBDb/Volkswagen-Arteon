@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.223996
+test_cases:
+- expected_values:
+    ARTEON_MIXTURE_ADPT_FACTOR: 1.62
+  response: 7E80562399600A2
+- expected_values:
+    ARTEON_MIXTURE_ADPT_FACTOR: 2.67
+  response: 7E805623996010B
+- expected_values:
+    ARTEON_MIXTURE_ADPT_FACTOR: 4.9
+  response: 7E80562399601EA

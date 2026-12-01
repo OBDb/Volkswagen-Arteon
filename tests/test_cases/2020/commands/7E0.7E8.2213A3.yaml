@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2213A3
+test_cases:
+- expected_values:
+    ARTEON_TI_MES4_PLS_1_3: 0
+  response: 7E8056213A30000
+- expected_values:
+    ARTEON_TI_MES4_PLS_1_3: 2.04
+  response: 7E8056213A301FE
+- expected_values:
+    ARTEON_TI_MES4_PLS_1_3: 3.552
+  response: 7E8056213A30378

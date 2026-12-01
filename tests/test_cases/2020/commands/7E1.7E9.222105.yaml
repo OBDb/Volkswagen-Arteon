@@ -1,0 +1,17 @@
+command_id: 7E1.7E9.222105
+test_cases:
+- expected_values:
+    ARTEON_TQ_TRANSMITTING: 0
+  response: '7E9056221050000'
+- expected_values:
+    ARTEON_TQ_TRANSMITTING: 2
+  response: '7E9056221050014'
+- expected_values:
+    ARTEON_TQ_TRANSMITTING: 2.4
+  response: '7E9056221050018'
+- expected_values:
+    ARTEON_TQ_TRANSMITTING: 5.9
+  response: 7E905622105003B
+- expected_values:
+    ARTEON_TQ_TRANSMITTING: 7.2
+  response: '7E9056221050048'

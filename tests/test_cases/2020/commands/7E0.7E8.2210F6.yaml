@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.2210F6
+test_cases:
+- expected_values:
+    ARTEON_MIS_PER_1000_2_7E0: 32768
+  response: 7E8076210F680003C43
+- expected_values:
+    ARTEON_MIS_PER_1000_2_7E0: 32769
+  response: 7E8076210F68001FB8F
+- expected_values:
+    ARTEON_MIS_PER_1000_2_7E0: 32774
+  response: 7E8076210F6800603F1
+- expected_values:
+    ARTEON_MIS_PER_1000_2_7E0: 32774
+  response: 7E8076210F68006F7FB
+- expected_values:
+    ARTEON_MIS_PER_1000_2_7E0: 32775
+  response: 7E8076210F680071302
+- expected_values:
+    ARTEON_MIS_PER_1000_2_7E0: 32798
+  response: 7E8076210F6801E1612

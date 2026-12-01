@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22202B
+test_cases:
+- expected_values:
+    ARTEON_ECT_RADIATOR_OUTLET_ACT: 8
+  response: 7E80562202B0050
+- expected_values:
+    ARTEON_ECT_RADIATOR_OUTLET_ACT: 76.6
+  response: 7E80562202B02FE
+- expected_values:
+    ARTEON_ECT_RADIATOR_OUTLET_ACT: 78.3
+  response: 7E80562202B030F

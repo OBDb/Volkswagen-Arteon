@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22117D
+test_cases:
+- expected_values:
+    ARTEON_N_32: 704
+  response: 7E80462117D16
+- expected_values:
+    ARTEON_N_32: 2016
+  response: 7E80462117D3F

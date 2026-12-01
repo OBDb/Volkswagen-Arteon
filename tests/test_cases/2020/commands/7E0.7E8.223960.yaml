@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.223960
+test_cases:
+- expected_values:
+    ARTEON_KNOCK_SENS_CYL_1: 0.357
+  response: '7E8056239600165'
+- expected_values:
+    ARTEON_KNOCK_SENS_CYL_1: 0.51
+  response: 7E80562396001FE
+- expected_values:
+    ARTEON_KNOCK_SENS_CYL_1: 0.77
+  response: '7E8056239600302'

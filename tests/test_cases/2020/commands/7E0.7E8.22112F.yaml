@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.22112F
+test_cases:
+- expected_values:
+    ARTEON_SEG_AD_MMV_ER_3: -1.86945
+  response: 7E80562112FE15F
+- expected_values:
+    ARTEON_SEG_AD_MMV_ER_3: -1.86778
+  response: 7E80562112FE166
+- expected_values:
+    ARTEON_SEG_AD_MMV_ER_3: -1.86492
+  response: 7E80562112FE172
+- expected_values:
+    ARTEON_SEG_AD_MMV_ER_3: -1.86444
+  response: 7E80562112FE174
+- expected_values:
+    ARTEON_SEG_AD_MMV_ER_3: -1.8623
+  response: 7E80562112FE17D

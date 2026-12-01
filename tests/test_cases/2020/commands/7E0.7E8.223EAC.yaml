@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.223EAC
+test_cases:
+- expected_values:
+    ARTEON_CHG_P_CTRL_VLV_V_POS_OPENED: 0.49134
+  response: 7E805623EAC0C94
+- expected_values:
+    ARTEON_CHG_P_CTRL_VLV_V_POS_OPENED: 0.50599
+  response: 7E805623EAC0CF4
+- expected_values:
+    ARTEON_CHG_P_CTRL_VLV_V_POS_OPENED: 0.51087
+  response: 7E805623EAC0D14
+- expected_values:
+    ARTEON_CHG_P_CTRL_VLV_V_POS_OPENED: 0.54993
+  response: 7E805623EAC0E14

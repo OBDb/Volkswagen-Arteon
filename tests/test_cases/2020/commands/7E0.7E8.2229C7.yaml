@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2229C7
+test_cases:
+- expected_values:
+    ARTEON_CHG_P_SENS_V: 1.621
+  response: 7E8056229C70655
+- expected_values:
+    ARTEON_CHG_P_SENS_V: 1.787
+  response: 7E8056229C706FB
+- expected_values:
+    ARTEON_CHG_P_SENS_V: 1.816
+  response: 7E8056229C70718
+- expected_values:
+    ARTEON_CHG_P_SENS_V: 2.158
+  response: 7E8056229C7086E

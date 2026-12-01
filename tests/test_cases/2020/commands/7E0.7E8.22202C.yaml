@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.22202C
+test_cases:
+- expected_values:
+    ARTEON_ECT_RADIATOR_OUTLET_SPEC: 81.7
+  response: 7E80562202C0331
+- expected_values:
+    ARTEON_ECT_RADIATOR_OUTLET_SPEC: 83.2
+  response: 7E80562202C0340
+- expected_values:
+    ARTEON_ECT_RADIATOR_OUTLET_SPEC: 84
+  response: 7E80562202C0348
+- expected_values:
+    ARTEON_ECT_RADIATOR_OUTLET_SPEC: 84.7
+  response: 7E80562202C034F
+- expected_values:
+    ARTEON_ECT_RADIATOR_OUTLET_SPEC: 85.5
+  response: 7E80562202C0357
+- expected_values:
+    ARTEON_ECT_RADIATOR_OUTLET_SPEC: 86.2
+  response: 7E80562202C035E
+- expected_values:
+    ARTEON_ECT_RADIATOR_OUTLET_SPEC: 87
+  response: 7E80562202C0366
+- expected_values:
+    ARTEON_ECT_RADIATOR_OUTLET_SPEC: 87.7
+  response: 7E80562202C036D
+- expected_values:
+    ARTEON_ECT_RADIATOR_OUTLET_SPEC: 88.5
+  response: 7E80562202C0375
+- expected_values:
+    ARTEON_ECT_RADIATOR_OUTLET_SPEC: 90
+  response: 7E80562202C0384
