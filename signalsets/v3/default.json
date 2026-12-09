@@ -94,7 +94,7 @@
   ]},
 { "hdr": "710", "rax": "77A", "fcm1": true, "cmd": {"22": "2A0C"}, "freq": 1, "dbgfilter": { "to": 2017, "years": [2019], "from": 2022 },
   "signals": [
-    {"id": "ARTEON_SSB_SOC", "path": "Battery", "fmt": { "len": 8, "max": 100, "unit": "percent" }, "name": "Start/stop battery state of charge"}
+    {"id": "ARTEON_SSB_SOC", "path": "Battery", "fmt": { "len": 8, "max": 100, "unit": "percent" }, "name": "Start/stop battery state of charge", "suggestedMetric": "starterBatteryStateOfCharge"}
   ]},
 { "hdr": "710", "rax": "77A", "fcm1": true, "cmd": {"22": "2A0E"}, "freq": 1, "dbgfilter": { "to": 2017, "years": [2019], "from": 2022 },
   "signals": [
